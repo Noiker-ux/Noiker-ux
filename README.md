@@ -2,6 +2,9 @@
 
 I specialize in building modern web applications using React and Next.js, with a strong focus on performance, scalability, and user experience. I also have hands-on experience with 3D graphics on the web (Three.js, React Three Fiber, WebGL), which I use to create interactive and visually rich interfaces.
 
+Tech Stack
+
+⚛️ React, Next.js, TypeScript, JavaScript, WebGL, Three.js, R3F, GLSL, REST API, Node.js (basic), PostgreSQL, Git
 <!--
 **Noiker-ux/Noiker-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
